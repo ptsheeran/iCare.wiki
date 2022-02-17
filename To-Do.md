@@ -1,0 +1,4 @@
+- Create Webscraper to get more data
+- Improve elastic search algorithm
+- Possibly provide differentiating suggestions
+- Possibly pull from multiple websites and aggregate data for the same illnesses
