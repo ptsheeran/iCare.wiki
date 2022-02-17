@@ -1,0 +1,6 @@
+- Prompt user to be more specific when adding symptoms doesn't narrow results
+     - This could be done by asking if they have a differentiating symptom
+     - Could also simply ask them to be more specific
+     - Chat bot will solve this issue, but there's no guarantee we get to that
+- Improve Elastic Search to not just and together symptoms and use all suggestions with a score within say 30% of the top score.
+     - This will prevent the issue of adding too many symptoms and filtering out all results
