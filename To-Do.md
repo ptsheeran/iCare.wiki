@@ -1,5 +1,0 @@
-- Create Webscraper to get more data
-- Improve elastic search algorithm, i.e. dealing with the "have" word in searching
-- Dealing with the situation with similar words
-- Possibly provide differentiating suggestions
-- Possibly pull from multiple websites and aggregate data for the same illnesses
